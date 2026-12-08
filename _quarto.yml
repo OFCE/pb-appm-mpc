@@ -30,7 +30,7 @@ lang: fr
 # Valeurs : ofce (défaut si absent), cepii, ife.
 # Pour le logo / co-branding des gabarits Typst (ife, ife-ofce, ife-cepii,
 # ife-ofce-cepii), utiliser le champ séparé `institut` (ofce-quarto-extensions).
-
+institution: ife
 
 # Métadonnées éditoriales (modèle de données v1) : listes, vides si aucune.
 # categories : classification éditoriale libre ; keywords : mots-clés libres ;
